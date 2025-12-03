@@ -1,0 +1,2 @@
+# Bazza
+Prosta baza danych
